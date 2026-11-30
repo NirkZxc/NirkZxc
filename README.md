@@ -107,7 +107,7 @@ More projects coming soon.
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-47%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-50%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-48-blue?style=flat)
 
@@ -150,25 +150,25 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   7 hrs 19 mins       ██████████████░░░░░░░░░░░   57.88 % 
-Markdown                 2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   20.10 % 
-Text                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-JavaScript               30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
-Other                    20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+Python                   7 hrs 26 mins       █████████████████░░░░░░░░   67.50 % 
+Markdown                 2 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
+Text                     40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+Other                    20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
+JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 23 mins      ██████████████████████░░░   89.98 % 
-Sublime Text             58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-Codex CLI                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
-PyCharm                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+Claude Code              9 hrs 45 mins       ██████████████████████░░░   88.51 % 
+Sublime Text             58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Codex CLI                15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+PyCharm                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 Notepad++                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-NIRK-OS                  7 hrs 3 mins        ██████████████░░░░░░░░░░░   55.77 % 
-result111                1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Unknown Project          58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
-ntos                     56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
-site                     55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
+NIRK-OS                  7 hrs 18 mins       █████████████████░░░░░░░░   66.25 % 
+result111                1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
+Unknown Project          58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+123result                38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
+ba1c8161fe9d92a0a616edb5c12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -185,7 +185,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 05:07:38 UTC
+ Last Updated on 30/11/2026 05:45:29 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
