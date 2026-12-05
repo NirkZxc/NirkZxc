@@ -150,21 +150,22 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   3 hrs 52 mins       █████████████░░░░░░░░░░░░   50.89 % 
-Markdown                 3 hrs 11 mins       ██████████░░░░░░░░░░░░░░░   41.93 % 
-Rust                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
-TOML                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-Text                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Markdown                 6 hrs 17 mins       ████████████░░░░░░░░░░░░░   48.15 % 
+Python                   5 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   41.04 % 
+PowerShell               32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
+Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 36 mins       █████████████████████████   100.00 % 
+Claude Code              13 hrs 4 mins       █████████████████████████   99.97 % 
+Sublime Text             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🐱‍💻 Projects: 
-NIRK-OS                  6 hrs 2 mins        ████████████████████░░░░░   79.26 % 
-PNP Research             32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
-ОШИБКА ВЗРОСЛЕНИЯ        27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
-ba1c8161fe9d92a0a616edb5c12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
-research                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+NIRK-OS                  8 hrs 15 mins       ████████████████░░░░░░░░░   63.07 % 
+PNP Research             2 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
+ОШИБКА ВЗРОСЛЕНИЯ        50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
+research                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+OSINT FORK               12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -181,7 +182,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 04/12/2026 12:33:02 UTC
+ Last Updated on 05/12/2026 05:42:09 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
