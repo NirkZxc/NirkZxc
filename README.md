@@ -107,7 +107,7 @@ More projects coming soon.
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-64%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-65%20hrs%2045%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -150,23 +150,23 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   5 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   41.40 % 
-Markdown                 5 hrs 18 mins       █████████░░░░░░░░░░░░░░░░   37.22 % 
-PowerShell               49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-Other                    30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-Astro                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+Python                   5 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   40.40 % 
+Markdown                 5 hrs 18 mins       █████████░░░░░░░░░░░░░░░░   36.31 % 
+Other                    51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+PowerShell               49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+Astro                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 9 mins       █████████████████████████   99.27 % 
-Notepad++                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
-Sublime Text             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Claude Code              14 hrs 30 mins      █████████████████████████   99.29 % 
+Notepad++                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Sublime Text             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🐱‍💻 Projects: 
-NIRK-OS                  5 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   39.44 % 
-PNP Research             2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
-OSINT FORK               2 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-ОШИБКА ВЗРОСЛЕНИЯ        50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
-Detailing-Template       47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
+NIRK-OS                  5 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   38.49 % 
+PNP Research             2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+OSINT FORK               2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+ОШИБКА ВЗРОСЛЕНИЯ        50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
+Detailing-Template       47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -183,7 +183,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 09:07:17 UTC
+ Last Updated on 10/12/2026 12:35:27 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
