@@ -150,23 +150,23 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   4 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.64 % 
-Markdown                 3 hrs 47 mins       ████████░░░░░░░░░░░░░░░░░   33.11 % 
-Other                    50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
-PowerShell               49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.24 % 
-Astro                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Python                   2 hrs 41 mins       ████████████░░░░░░░░░░░░░   46.72 % 
+Other                    35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+Markdown                 34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+Astro                    27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
+JavaScript               22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 22 mins      █████████████████████████   99.09 % 
-Notepad++                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
-Sublime Text             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Claude Code              5 hrs 38 mins       █████████████████████████   98.25 % 
+Notepad++                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
+Sublime Text             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🐱‍💻 Projects: 
-NIRK-OS                  3 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░   31.99 % 
-PNP Research             2 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
-OSINT FORK               2 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
-Detailing-Template       47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
-research                 32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+OSINT FORK               1 hr 49 mins        ████████░░░░░░░░░░░░░░░░░   31.78 % 
+NIRK-OS                  1 hr 11 mins        █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Detailing-Template       47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+Detailing                22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
+checker                  21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -183,7 +183,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 13:16:18 UTC
+ Last Updated on 12/12/2026 13:22:40 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
