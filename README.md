@@ -150,22 +150,22 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    28 mins             ████████░░░░░░░░░░░░░░░░░   33.11 % 
-TypeScript               14 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
-Astro                    11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
-HTML                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Python                   9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Other                    28 mins             ██████████░░░░░░░░░░░░░░░   38.22 % 
+TypeScript               14 mins             █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+Astro                    11 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
+Python                   9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
+JavaScript               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 
 🔥 Editors: 
-Claude Code              1 hr 20 mins        ████████████████████████░   94.91 % 
-Notepad++                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+Claude Code              1 hr 9 mins         ████████████████████████░   94.13 % 
+Notepad++                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
 
 🐱‍💻 Projects: 
-Detailing                22 mins             ███████░░░░░░░░░░░░░░░░░░   26.99 % 
-checker                  21 mins             ██████░░░░░░░░░░░░░░░░░░░   25.12 % 
-detailing_next           14 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-test-portf               11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-source                   9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Detailing                22 mins             ████████░░░░░░░░░░░░░░░░░   31.16 % 
+checker                  21 mins             ███████░░░░░░░░░░░░░░░░░░   29.01 % 
+detailing_next           14 mins             █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
+source                   9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
+Unknown Project          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -182,7 +182,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 12:00:10 UTC
+ Last Updated on 15/12/2026 17:58:27 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
