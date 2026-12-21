@@ -113,7 +113,7 @@ More projects coming soon.
 
 **🐱 My GitHub Data** 
 
-> 📦 861 Bytes Used in GitHub's Storage 
+> 📦 862 Bytes Used in GitHub's Storage 
  > 
 > 🏆 14 Contributions in the Year 2026
  > 
@@ -173,7 +173,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 03:17:21 UTC
+ Last Updated on 21/12/2026 03:39:52 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
