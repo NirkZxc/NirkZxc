@@ -113,7 +113,7 @@ More projects coming soon.
 
 **🐱 My GitHub Data** 
 
-> 📦 862 Bytes Used in GitHub's Storage 
+> 📦 863 Bytes Used in GitHub's Storage 
  > 
 > 🏆 14 Contributions in the Year 2026
  > 
@@ -150,14 +150,19 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    22 mins             █████████████████████████   100.00 % 
+Other                    40 mins             ██████████████░░░░░░░░░░░   57.29 % 
+JSON                     29 mins             ██████████░░░░░░░░░░░░░░░   40.95 % 
+Batchfile                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 
 🔥 Editors: 
-Claude Code              22 mins             █████████████████████████   99.63 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+Claude Code              1 hr 10 mins        █████████████████████████   98.13 % 
+Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 🐱‍💻 Projects: 
-NEXUS                    22 mins             █████████████████████████   100.00 % 
+NEXUS                    1 hr 8 mins         ████████████████████████░   96.49 % 
+Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -174,7 +179,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 05:12:43 UTC
+ Last Updated on 23/12/2026 04:30:03 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
