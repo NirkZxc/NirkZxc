@@ -107,7 +107,7 @@ More projects coming soon.
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-65%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-66%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -150,19 +150,21 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    40 mins             ██████████████░░░░░░░░░░░   57.29 % 
-JSON                     29 mins             ██████████░░░░░░░░░░░░░░░   40.95 % 
-Batchfile                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Other                    1 hr                ██████████░░░░░░░░░░░░░░░   38.18 % 
+TypeScript               46 mins             ███████░░░░░░░░░░░░░░░░░░   29.42 % 
+JSON                     35 mins             ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
+CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+Rust                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
 
 🔥 Editors: 
-Claude Code              1 hr 10 mins        █████████████████████████   98.13 % 
-Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Claude Code              2 hrs 37 mins       █████████████████████████   99.16 % 
+Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-NEXUS                    1 hr 8 mins         ████████████████████████░   96.49 % 
-Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+NEXUS                    2 hrs 35 mins       █████████████████████████   98.42 % 
+Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -179,7 +181,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 04:30:03 UTC
+ Last Updated on 24/12/2026 04:36:41 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
