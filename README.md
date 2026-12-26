@@ -150,21 +150,21 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    1 hr 16 mins        ███████████░░░░░░░░░░░░░░   43.58 % 
-TypeScript               46 mins             ███████░░░░░░░░░░░░░░░░░░   26.72 % 
-JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
-CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
-Rust                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Other                    1 hr 32 mins        ████████████░░░░░░░░░░░░░   48.34 % 
+TypeScript               46 mins             ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
+JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Rust                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 53 mins       █████████████████████████   99.23 % 
-Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Claude Code              3 hrs 9 mins        █████████████████████████   99.30 % 
+Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🐱‍💻 Projects: 
-NEXUS                    2 hrs 51 mins       █████████████████████████   98.56 % 
-Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+NEXUS                    3 hrs 8 mins        █████████████████████████   98.68 % 
+Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -181,7 +181,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 04:16:12 UTC
+ Last Updated on 26/12/2026 04:14:34 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
