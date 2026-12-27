@@ -113,7 +113,7 @@ More projects coming soon.
 
 **🐱 My GitHub Data** 
 
-> 📦 864 Bytes Used in GitHub's Storage 
+> 📦 865 Bytes Used in GitHub's Storage 
  > 
 > 🏆 14 Contributions in the Year 2026
  > 
@@ -150,19 +150,18 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    1 hr 32 mins        ████████████░░░░░░░░░░░░░   48.34 % 
-TypeScript               46 mins             ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
-JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+Other                    1 hr 32 mins        ████████████░░░░░░░░░░░░░   48.31 % 
+TypeScript               46 mins             ██████░░░░░░░░░░░░░░░░░░░   24.48 % 
+JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.68 % 
 CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
 Rust                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 9 mins        █████████████████████████   99.30 % 
+Claude Code              3 hrs 9 mins        █████████████████████████   99.34 % 
 Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🐱‍💻 Projects: 
-NEXUS                    3 hrs 8 mins        █████████████████████████   98.68 % 
+NEXUS                    3 hrs 7 mins        █████████████████████████   98.68 % 
 Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 ```
@@ -181,7 +180,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 04:14:34 UTC
+ Last Updated on 27/12/2026 03:54:58 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
