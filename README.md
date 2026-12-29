@@ -113,7 +113,7 @@ More projects coming soon.
 
 **🐱 My GitHub Data** 
 
-> 📦 865 Bytes Used in GitHub's Storage 
+> 📦 866 Bytes Used in GitHub's Storage 
  > 
 > 🏆 14 Contributions in the Year 2026
  > 
@@ -150,20 +150,20 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    1 hr 36 mins        ████████████░░░░░░░░░░░░░   49.47 % 
-TypeScript               46 mins             ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
-CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
-Rust                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+Other                    1 hr 14 mins        ██████████░░░░░░░░░░░░░░░   39.96 % 
+TypeScript               46 mins             ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
+JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
+Text                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
+CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 13 mins       █████████████████████████   99.36 % 
-Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+Claude Code              3 hrs 4 mins        █████████████████████████   99.33 % 
+Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 
 🐱‍💻 Projects: 
-NEXUS                    3 hrs 12 mins       █████████████████████████   98.71 % 
-Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+NEXUS                    3 hrs 3 mins        █████████████████████████   98.65 % 
+Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -180,7 +180,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 04:21:33 UTC
+ Last Updated on 29/12/2026 05:38:48 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
