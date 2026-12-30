@@ -107,13 +107,13 @@ More projects coming soon.
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-67%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-67%20hrs%2036%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 866 Bytes Used in GitHub's Storage 
+> 📦 3.6 kB Used in GitHub's Storage 
  > 
 > 🏆 14 Contributions in the Year 2026
  > 
@@ -121,7 +121,7 @@ More projects coming soon.
  > 
 > 📜 4 Public Repositories 
  > 
-> 🔑 0 Private Repositories 
+> 🔑 1 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
@@ -150,27 +150,28 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    1 hr 14 mins        ██████████░░░░░░░░░░░░░░░   39.96 % 
-TypeScript               46 mins             ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
-JSON                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
-Text                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
-CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
+Other                    55 mins             ████████░░░░░░░░░░░░░░░░░   33.12 % 
+TypeScript               46 mins             ███████░░░░░░░░░░░░░░░░░░   28.01 % 
+Text                     33 mins             █████░░░░░░░░░░░░░░░░░░░░   20.17 % 
+CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
+JSON                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 4 mins        █████████████████████████   99.33 % 
-Notepad++                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Claude Code              2 hrs 16 mins       ████████████████████░░░░░   81.50 % 
+Notepad++                31 mins             █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
 
 🐱‍💻 Projects: 
-NEXUS                    3 hrs 3 mins        █████████████████████████   98.65 % 
-Яичная скорлупка         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+NEXUS                    2 hrs 16 mins       ████████████████████░░░░░   81.50 % 
+Монтаж и обслуживание кон25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
+Unknown Project          5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
 ```
 
 **I Mostly Code in Rust** 
 
 ```text
-Rust                     2 repos             █████████████████░░░░░░░░   66.67 % 
-Kotlin                   1 repo              ████████░░░░░░░░░░░░░░░░░   33.33 % 
+Rust                     2 repos             ████████████░░░░░░░░░░░░░   50.00 % 
+TypeScript               1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Kotlin                   1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
 ```
 
 
@@ -180,7 +181,7 @@ Kotlin                   1 repo              ████████░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:38:48 UTC
+ Last Updated on 30/12/2026 04:39:09 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
