@@ -150,24 +150,25 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Text                     33 mins             ████████████░░░░░░░░░░░░░   48.62 % 
-Other                    21 mins             ████████░░░░░░░░░░░░░░░░░   31.17 % 
-Image (png)              5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
-TypeScript               3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
-Python                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
+Text                     33 mins             ███████████████░░░░░░░░░░   60.26 % 
+Image (png)              5 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
+Other                    5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
+Python                   5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+TypeScript               3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
 
 🔥 Editors: 
-Claude Code              33 mins             ████████████░░░░░░░░░░░░░   49.02 % 
-Notepad++                31 mins             ███████████░░░░░░░░░░░░░░   45.27 % 
-PyCharm                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
-Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+Notepad++                31 mins             ██████████████░░░░░░░░░░░   56.11 % 
+Claude Code              17 mins             ████████░░░░░░░░░░░░░░░░░   31.75 % 
+Sublime Text             2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
+PyCharm                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
+Copilot CLI              1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
 
 🐱‍💻 Projects: 
-NEXUS                    33 mins             ████████████░░░░░░░░░░░░░   49.02 % 
-Монтаж и обслуживание кон25 mins             █████████░░░░░░░░░░░░░░░░   37.51 % 
-Unknown Project          5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
-detailing-demo           2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
-fluffy-eureka-b2a87b89   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Монтаж и обслуживание кон25 mins             ████████████░░░░░░░░░░░░░   46.50 % 
+NEXUS                    17 mins             ████████░░░░░░░░░░░░░░░░░   31.75 % 
+Unknown Project          8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
+detailing-demo           2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+fluffy-eureka-b2a87b89   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 ```
 
 **I Mostly Code in Rust** 
@@ -185,7 +186,7 @@ Kotlin                   1 repo              ██████░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/NirkZxc/NirkZxc/main/assets/bar_graph.png)
 
 
- Last Updated on 01/01/2027 04:59:30 UTC
+ Last Updated on 02/01/2027 04:33:00 UTC
 <!--END_SECTION:waka-->
 
 ## 🧠 Currently Exploring
